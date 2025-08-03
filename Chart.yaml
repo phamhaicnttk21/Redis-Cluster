@@ -1,0 +1,10 @@
+apiVersion: v2
+name: redis-cache
+description: A Helm chart for Redis Cache
+type: application
+
+version: 0.1.0
+appVersion: "1.16.0"
+maintainers:
+  - name: Hai Pham
+    email: phamhaicnttk21@gmail.com
